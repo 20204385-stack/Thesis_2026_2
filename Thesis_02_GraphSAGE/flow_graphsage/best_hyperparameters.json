@@ -1,0 +1,11 @@
+{
+  "hidden_size": 128,
+  "learning_rate": 0.00026587543983272726,
+  "batch_size": 2048,
+  "weight_decay": 1.2561043700013547e-05,
+  "epochs": 4,
+  "validation_malicious_recall": 0.9995796553173603,
+  "trials_run": 20,
+  "seed": 42,
+  "objective": "validation_malicious_recall"
+}
