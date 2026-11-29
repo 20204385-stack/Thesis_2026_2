@@ -1,0 +1,18 @@
+{
+  "window_size": 10,
+  "hidden_dim": 64,
+  "num_layers": 3,
+  "dropout": 0.002385426615477554,
+  "learning_rate": 0.0015205111877703743,
+  "weight_decay": 3.2310850354934614e-05,
+  "batch_size": 256,
+  "epochs": 4,
+  "validation_malicious_recall": 0.9969498910675382,
+  "validation_accuracy": 0.8689456548960681,
+  "accuracy_threshold": 0.65,
+  "validation_objective_score": 0.9969498910675382,
+  "trials_run": 20,
+  "seed": 42,
+  "objective": "validation_malicious_recall_with_soft_accuracy_threshold",
+  "validation_fraction": 0.1
+}

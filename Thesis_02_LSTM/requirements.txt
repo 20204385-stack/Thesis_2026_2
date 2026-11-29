@@ -1,0 +1,8 @@
+#python -m pip install -r requirements.txt
+#python .\training.py
+
+numpy>=1.24
+pandas>=2.0
+matplotlib
+optuna>=3.0
+torch>=2.0
